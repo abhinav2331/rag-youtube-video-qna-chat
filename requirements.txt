@@ -1,0 +1,30 @@
+# Backend (FastAPI + RAG)
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic-settings
+python-dotenv
+youtube-transcript-api
+
+
+# LangChain
+langchain
+langchain-classic
+langchain-openai
+langchain-community
+langchain-postgres
+langchain-text-splitters
+langchain-nvidia-ai-endpoints
+
+# PDF + vector search
+pymupdf
+faiss-cpu
+
+# Frontend (Streamlit)
+streamlit
+requests
+
+
+
+
+
